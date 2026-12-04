@@ -4,21 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>My Certifications</title>
+    <title>Devendra Nagpure | Certifications</title>
 
     <style>
         * {
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
 .profile-header {
-    max-width: 1100px;
+    max-width: 1150px;
     margin: auto;
     display: grid;
     grid-template-columns: 160px 1fr 160px;
     align-items: center;
-    min-height: 180px;
-    padding: 20px;
+    min-height: 190px;
 }
 
 .profile-left {
@@ -27,10 +30,7 @@
 
 .profile-center {
     text-align: center;
-}
-
-.profile-right {
-    text-align: right;
+    line-height: 1.6;
 }
 
 .profile-photo {
@@ -43,44 +43,21 @@
 
 .profile-center h1 {
     margin: 0;
-    font-size: 36px;
+    font-size: 38px;
+    letter-spacing: 0.5px;
 }
 
-.profile-center p {
-    margin-top: 12px;
-    font-size: 16px;
+.portfolio-title {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.profile-subtitle {
+    margin-top: 6px;
+    font-size: 15px;
     color: #d1d5db;
-    line-height: 1.5;
-}
-
-.linkedin-button {
-    display: inline-block;
-    padding: 11px 18px;
-    background: white;
-    color: #2563eb;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: bold;
-}
-
-.linkedin-button:hover {
-    background: #f3f4f6;
-}
-
-.portfolio-button {
-    display: block;
-    width: fit-content;
-    margin: 12px 0 0 auto;
-    padding: 11px 18px;
-    background: #2563eb;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: bold;
-}
-
-.portfolio-button:hover {
-    background: #1d4ed8;
 }
 
         
@@ -94,19 +71,64 @@
         header {
             background: #1f2937;
             color: white;
-            text-align: center;
-            padding: 50px 20px;
+            padding: 30px 20px;
         }
 
-        header h1 {
-            margin: 0;
-            font-size: 36px;
+        /* ===== NAVIGATION ===== */
+
+        nav {
+            background: white;
+            border-bottom: 1px solid #ddd;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
 
-        header p {
-            margin-top: 12px;
-            font-size: 17px;
-            color: #d1d5db;
+        .nav-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 10px;
+        }
+
+        .nav-button {
+            padding: 7px 14px;
+            border-radius: 6px;
+            font-size: 13px;
+            transition: 0.2s;
+        }
+
+        nav a.linkedin-button {
+            background: #eef2ff;
+            color: #2563eb;
+        }
+
+        nav a.portfolio-button {
+            background: #2563eb;
+            color: white;
+        }
+
+        nav a.nav-button:hover {
+            opacity: 0.82;
         }
 
         .container {
@@ -170,10 +192,41 @@
         }
 
         footer {
+            background: #1f2937;
+            color: #d1d5db;
             text-align: center;
-            padding: 30px;
-            color: #777;
+            padding: 30px 20px;
             font-size: 14px;
+        }
+
+        .footer-connect {
+            font-weight: bold;
+            color: white;
+            font-size: 16px;
+            margin: 0 0 12px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            color: #d1d5db;
+            text-decoration: none;
+            padding: 7px 14px;
+            border: 1px solid #4b5563;
+            border-radius: 6px;
+            transition: 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            border-color: #2563eb;
+            background: #2563eb;
         }
 
             /* =====================================
@@ -190,13 +243,29 @@
         }
 
         .profile-left,
-        .profile-center,
-        .profile-right {
+        .profile-center {
             text-align: center;
         }
 
-        .portfolio-button {
-        margin: 12px auto 0 auto;
+        .profile-center h1 {
+            font-size: 30px;
+        }
+
+        .portfolio-title {
+            font-size: 18px;
+        }
+
+        .profile-subtitle {
+            font-size: 14px;
+        }
+
+        .nav-container {
+            padding: 10px 14px;
+        }
+
+        .nav-button {
+            padding: 6px 10px;
+            font-size: 12px;
         }
 
     }
@@ -220,24 +289,48 @@
         <!-- Center: Name and Title -->
         <div class="profile-center">
 
-            <h1>My Certifications</h1>
+            <h1>
+                Devendra Nagpure
+            </h1>
 
-          <p>Professional Certifications & Technical Training</p>
+            <div class="portfolio-title">
+                Certifications &amp; Technical Training
+            </div>
+
+            <div class="profile-subtitle">
+                Ph.D. Researcher | IIT Madras
+            </div>
 
         </div>
 
-<!-- Right: LinkedIn -->
-        <div class="profile-right">
+
+    </div>
+
+    
+</header>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <div class="nav-container">
+
+        <a href="#certifications">
+            All Certifications
+        </a>
+
+        <div class="nav-links">
 
             <a href="https://www.linkedin.com/in/devendranagpure/"
                target="_blank"
-               class="linkedin-button">
+               class="nav-button linkedin-button">
                 LinkedIn
             </a>
 
             <a href="https://devendranagpure13.github.io/portfolio/"
-                target="_blank"
-                class="portfolio-button">
+               target="_blank"
+               class="nav-button portfolio-button">
                 Portfolio
             </a>
 
@@ -245,10 +338,9 @@
 
     </div>
 
-    
-</header>
+</nav>
 
-<div class="container">
+<div class="container" id="certifications">
 
     <!-- FEA & Simulation -->
     <section class="category">
@@ -496,7 +588,7 @@
                 </div>
 
                 <a class="button"
-                   href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=9ba86e53-289a-4e5e-9498-f433bd2b6cca&"
+                   href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=844f886e-63ad-4fa0-bc0a-8c47391e3bc8&"
                    target="_blank">
                     View Certificate
                 </a>
@@ -513,6 +605,24 @@
         <h2>Workshop and Participation</h2>
 
         <div class="certificates">
+
+            <div class="card">
+                <h3>Scientific ML for Computational Mechanics: PINNs and Neural Operators</h3>
+
+                <div class="issuer">
+                     NPTEL+, IIT Madras
+                </div>
+
+                <div class="description">
+                    Physics-informed neural networks (PINNs) and neural operators for computational mechanics.
+                </div>
+
+                <a class="button"
+                   href="https://elearn.nptel.ac.in/ecertificate?q=NP25WS783209127211"
+                   target="_blank">
+                    View Certificate
+                </a>
+            </div>
 
             <div class="card">
                 <h3>Workshop on characterizing plasticity in deformed metals</h3>
@@ -613,7 +723,7 @@
                 </div>
 
                 <div class="description">
-                    Part of team TEKNICA in International Go-Kart Champianship in collabration of Rebublic Motors
+                    Part of team TEKNICA in International Go-Kart Championship in collaboration of Republic Motors
                 </div>
 
                 <a class="button"
@@ -630,7 +740,29 @@
 </div>
 
 <footer>
-    © 2026 | Certification Portfolio
+
+    <p class="footer-connect">
+        Connect
+    </p>
+
+    <div class="footer-links">
+
+        <a href="https://www.linkedin.com/in/devendranagpure/"
+           target="_blank">
+            LinkedIn
+        </a>
+
+        <a href="https://devendranagpure13.github.io/portfolio/"
+           target="_blank">
+            Portfolio
+        </a>
+
+    </div>
+
+    <p>
+        © 2026 Devendra Nagpure | Certification Portfolio
+    </p>
+
 </footer>
 
 </body>
